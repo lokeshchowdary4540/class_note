@@ -1,0 +1,297 @@
+:root {
+  --ink: #202644;
+  --muted: #727991;
+  --paper: #fffdf9;
+  --line: #e8e4dc;
+  --purple: #7462b5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+main {
+  max-width: 920px;
+  margin: auto;
+  padding: 0 26px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 80px 0 48px;
+  background: radial-gradient(circle at 84% 35%, #e9e4ff 0, transparent 26%);
+}
+
+header > p {
+  max-width: 280px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #6e5fa5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+}
+
+h1 {
+  font-size: clamp(48px, 8vw, 76px);
+  line-height: 0.95;
+  letter-spacing: -2px;
+}
+
+h1 em {
+  color: var(--purple);
+  font-style: normal;
+}
+
+h2 {
+  font-size: 31px;
+  letter-spacing: -0.8px;
+}
+
+.card {
+  margin-bottom: 28px;
+  padding: 34px;
+  border-radius: 16px;
+  background: #eae5ff;
+}
+
+.card p {
+  margin: 8px 0 18px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.access {
+  max-width: 400px;
+}
+
+.team-warning {
+  margin: 4px 0 18px !important;
+  padding: 12px 14px;
+  border-left: 4px solid #7462b5;
+  border-radius: 6px;
+  background: #fff8d9;
+  color: #4a426b !important;
+  font-size: 13px !important;
+  line-height: 1.5;
+}
+
+.team-warning strong {
+  color: #202644;
+}
+
+.upload-card {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 45px;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 12px;
+  border: 1px solid #d5d0df;
+  border-radius: 8px;
+  background: white;
+  font: 14px "DM Sans", sans-serif;
+}
+
+.file-label input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.file-label span {
+  display: block;
+  margin-top: 7px;
+  padding: 12px;
+  border: 1px dashed #a59abf;
+  border-radius: 8px;
+  background: white;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+button {
+  justify-self: start;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: var(--ink);
+  color: white;
+  font: 700 14px "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--purple);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.library {
+  padding: 42px 0 76px;
+}
+
+.library-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 25px;
+}
+
+.library-header input {
+  width: 210px;
+}
+
+.notes-list {
+  display: grid;
+  gap: 10px;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+
+.note-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 42px;
+  border-radius: 6px;
+  background: #fde4d2;
+  color: #a35135;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.note-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.note-title {
+  margin: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note-meta {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.open {
+  padding: 9px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.empty,
+.status {
+  padding: 20px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.error {
+  color: #a43e3e !important;
+}
+
+footer {
+  padding: 25px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 650px) {
+  main {
+    padding: 0 18px;
+  }
+
+  header {
+    display: block;
+    padding: 55px 0 35px;
+  }
+
+  header > p {
+    margin-top: 20px;
+  }
+
+  .upload-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 25px;
+  }
+
+  .library-header {
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+  }
+
+  .library-header input {
+    width: 100%;
+  }
+}
+.upload-tip {
+  display: block;
+  margin-top: 7px;
+  color: #68617e;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}

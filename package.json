@@ -1,0 +1,16 @@
+{
+  "name": "class-notes-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "googleapis": "^176.0.0",
+    "multer": "^2.2.0"
+  }
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class Notes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">OUR SHARED SPACE</p>
+        <h1>Class <em>Notes</em></h1>
+      </div>
+
+      <p>
+        Upload a PDF for your friends, or open a note whenever you need it.
+      </p>
+    </header>
+
+    <section id="access-card" class="card access">
+      <p class="eyebrow">FRIENDS ONLY</p>
+      <h2>Enter the group code</h2>
+
+      <p>
+        This keeps the notes library private to your group.
+      </p>
+
+      <p class="team-warning">
+        <strong>Team Hoc members only.</strong>
+        Unauthorized use may have consequences.
+      </p>
+
+      <form id="access-form">
+        <input
+          id="access-code"
+          type="password"
+          required
+          placeholder="Group code"
+        >
+
+        <button type="submit">Open notes →</button>
+      </form>
+
+      <p id="access-error" class="error" hidden></p>
+    </section>
+
+    <div id="app" hidden>
+      <section class="card upload-card">
+        <div>
+          <p class="eyebrow">ADD A NOTE</p>
+          <h2>Upload a PDF</h2>
+          <p>For Any deletion of file contact admin</p>
+        </div>
+
+        <form id="upload-form">
+          <label>
+            Note name
+
+            <input
+              name="title"
+              type="text"
+              required
+              maxlength="80"
+              placeholder="e.g. MLAI -UPTO DATE"
+            >
+
+            <span class="upload-tip">
+              Give it a clear name so everyone can find it
+            </span>
+          </label>
+
+          <label class="file-label">
+            PDF document
+
+            <input
+              name="pdf"
+              id="pdf-file"
+              type="file"
+              required
+              accept="application/pdf,.pdf"
+            >
+
+            <span id="file-name">Choose a PDF (up to 50 MB,Higher MB Needs compression)</span>
+          </label>
+
+          <button id="upload-button" type="submit">Upload note ↑</button>
+
+          <p id="upload-status" class="status" hidden></p>
+        </form>
+      </section>
+
+      <section class="library">
+        <div class="library-header">
+          <div>
+            <p class="eyebrow">LIBRARY</p>
+            <h2>Available notes</h2>
+          </div>
+
+          <input
+            id="search"
+            type="search"
+            placeholder="Search notes..."
+          >
+        </div>
+
+        <div id="notes-list" class="notes-list"></div>
+
+        <p id="empty-message" class="empty" hidden>
+          No notes yet. Be the first to upload one.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    PDF files only · Use clear titles ·  Dedicated to Team Hoc
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
