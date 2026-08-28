@@ -1,10 +1,15 @@
 import "dotenv/config";
+import cookieParser from "cookie-parser";
+
+
+
 import express from "express";
 import multer from "multer";
 import { google } from "googleapis";
 import { Readable } from "stream";
 
 const app = express();
+app.use(cookieParser());
 
 const upload = multer({
   storage: multer.memoryStorage(),
