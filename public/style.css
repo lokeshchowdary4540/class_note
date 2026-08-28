@@ -295,3 +295,38 @@ footer {
   font-weight: 400;
   line-height: 1.4;
 }
+.notice-box {
+  margin-top: 20px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.notice-box p {
+  margin: 0 0 10px;
+}
+
+.notice-box p:last-child {
+  margin-bottom: 0;
+}
+
+.notice-box strong {
+  color: #1e293b;
+}
+
+.notice-highlight {
+  padding: 10px 12px;
+  margin-top: 12px !important;
+  border-radius: 8px;
+  background: #fff7ed;
+  border-left: 4px solid #f97316;
+  color: #7c2d12;
+}
+
+.notice-highlight strong {
+  color: #9a3412;
+}
